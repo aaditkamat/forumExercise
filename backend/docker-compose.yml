@@ -1,0 +1,28 @@
+# Use postgres/example user/password credentials
+version: 'latest'
+
+services:
+  dev_db:
+    image: postgres
+    restart: always
+    # set shared memory limit when using docker-compose
+    shm_size: 128mb
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: devdb
+      POSTGRES_HOST: localhost
+
+  prod_db:
+    image: postgres
+    # set shared memory limit when using docker-compose
+    shm_size: 256mb
+    ports:
+      - "5433:5433"
+    environment:
+      POSTGRES_USER: produser
+      POSTGRES_PASSWORD: prodpassword
+      POSTGRES_DB: proddb
+      POSTGRES_HOST: localhost
