@@ -20,7 +20,7 @@
     "http-status-codes": "^2.3.0",
     "jet-logger": "^2.0.1",
     "jsonwebtoken": "^9.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "morgan": "^1.10.0",
     "pg-promise": "^11.13.0",
     "swagger-ui-express": "^5.0.1",
